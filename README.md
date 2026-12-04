@@ -2,6 +2,8 @@
   <img src="./assets/profile-header.png" width="100%" alt="Hi, I’m Lifei Xiao — 3D Vision, Robotics, and World Models. SRE Engineer exploring Embodied AI, with a friendly waving robot illustration.">
 </p>
 
+**[个人信息 / Personal Profile](https://lifeixiao.github.io/xlf/)**
+
 I completed my **master's studies at Nanjing University of Information Science and Technology (NUIST)**, where I worked with the **HCI Lab** on **3D computer vision, computer graphics, and robotics**.
 
 I'm currently an **SRE Engineer at Sinopharm**, working on system reliability, AIOps, and operational automation.
